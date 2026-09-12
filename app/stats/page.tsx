@@ -123,7 +123,7 @@ export default function StatsPage() {
 
   // 載入配置文件
   useEffect(() => {
-    fetch('/2026/data/stats-config.json')
+    fetch('/2026/landing/data/stats-config.json')
       .then(response => response.json())
       .then((configData: StatsConfig) => {
         setConfig(configData);

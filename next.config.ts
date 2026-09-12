@@ -6,9 +6,7 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  // 設置 basePath 和 assetPrefix 為 /2026
-  basePath: '/2026',
-  assetPrefix: '/2026',
+  basePath: '/2026/landing',
 };
 
 export default nextConfig;
